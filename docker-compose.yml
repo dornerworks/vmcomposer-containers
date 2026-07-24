@@ -1,0 +1,7 @@
+version: '3.6'
+services:
+  serverdemo:
+    container_name: webserver_demo
+    image: joseluisq/static-web-server:2
+    ports:
+      - "8787:80"
